@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Día de la Novia amorchito de mi vida</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card {
+      max-width: 600px;
+      margin: auto;
+      padding: 30px;
+      border: 2px solid #ff69b4;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #ff69b4;
+      background-color: #111;
+    }
+
+    h1 {
+      color: #ff69b4;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      color: #ccc;
+      margin-top: 0;
+    }
+
+    img {
+      width: 250px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #ff69b4;
+      margin: 20px 0;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin: 15px 0;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 20px;
+      box-shadow: 0 0 10px #ff69b4;
+      transition: background 0.3s;
+    }
+
+    .button:hover {
+      background-color: #ff85c1;
+    }
+
+    .mensaje-oculto {
+      display: none;
+      margin-top: 20px;
+      font-weight: bold;
+      color: #ffe4f5;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Feliz Día de la Novia</h1>
+    <h2>1 de Agosto</h2>
+    <img src="images/angie-zw7NnEaST8Y-unsplash.jpg" alt="Campo de girasoles" />
+    <p>En este día especial, quiero que sepas...</p>
+    <p>Eres el sol que ilumina mis días como este campo de girasoles mi niña hermosha.</p>
+
+    <button class="button" onclick="mostrarMensaje()">💖 Haz clic, mi amor</button>
+
+    <p class="mensaje-oculto" id="mensajeBonito">Te amo mucho, mi princesita hermosha 🌻</p>
+
+    <p style="margin-top: 25px;">Cada latido de mi corazón lleva tu nombre. Feliz 1 de agosto, mi vida.</p>
+  </div>
+
+  <script>
+    function mostrarMensaje() {
+      document.getElementById("mensajeBonito").style.display = "block";
+    }
+  </script>
+</body>
+</html>
